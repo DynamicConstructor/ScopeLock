@@ -6,6 +6,7 @@ const navigation = [
   { name: "Change Requests", href: "/change-requests" },
   { name: "Approvals", href: "/approvals" },
   { name: "Reports", href: "/reports" },
+  { name: "AI Analyzer", href: "/scope-analyzer" },
 ];
 
 type AppShellProps = {
